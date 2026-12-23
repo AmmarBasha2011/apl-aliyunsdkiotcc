@@ -1,0 +1,20 @@
+{
+  "name": "aliyunsdkiotcc",
+  "package": "aliyun-python-sdk-iotcc",
+  "version": "1.0.0",
+  "title": "مكتبة aliyunsdkiotcc للغة APL",
+  "description": "مكتبة aliyunsdkiotcc للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkiotcc.",
+  "entry": "aliyunsdkiotcc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-iotcc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyunsdkiotcc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyunsdkiotcc"
+}
